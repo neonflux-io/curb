@@ -10,23 +10,26 @@ out/
 *.db-journal
 *.db-wal
 *.db-shm
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+*.sqlite-shm
 
 # Launcher runtime
 .curb-runtime/
 
-# Generated sites
+# Local generated content
 sites/
 !app/src/app/api/sites/
 !app/src/app/api/sites/**
+site-backups/
+output/
 
 # Environment
-.env
-.env.local
 .env*.local
 
 # IDE
 .idea/
-.vscode/
 *.swp
 *.swo
 
@@ -45,3 +48,7 @@ playwright-report/
 test-results/
 blob-report/
 output/playwright/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
